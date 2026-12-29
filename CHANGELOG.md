@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.11
+
+### Patch Changes
+
+- 5cd5cd9: Refresh the bundled public Inco model catalog.
+
 ## 1.0.10
 
 ### Patch Changes
