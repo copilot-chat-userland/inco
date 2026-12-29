@@ -3,19 +3,16 @@ import test from "node:test";
 import { FALLBACK_MODEL_METADATA, modelCatalogFromApi, advertisedModelLimits } from "./catalog";
 
 test("bundled public catalog preserves fast tiers, prices and explicit modalities", () => {
-  assert.equal(FALLBACK_MODEL_METADATA.length, 8);
+  assert.equal(FALLBACK_MODEL_METADATA.length, 6);
   const fast = FALLBACK_MODEL_METADATA.find((m) => m.id === "deepseek-v4.1-flash:fast")!;
   assert.equal(fast.contextLength, 1_048_576);
   assert.equal(fast.imageInput, true);
   assert.deepEqual(fast.cost, { input: 0.6, cacheRead: 0.012, output: 2.4 });
   assert.equal(FALLBACK_MODEL_METADATA.find((m) => m.id === "deepseek-v4.1-flash")?.imageInput, true);
-  const minimax = FALLBACK_MODEL_METADATA.find((m) => m.id === "minimax-m3.1-flash")!;
-  assert.equal(minimax.imageInput, true);
-  assert.deepEqual(minimax.cost, { input: 0.15, cacheRead: 0.03, output: 0.6 });
   const kimi = FALLBACK_MODEL_METADATA.find((m) => m.id === "kimi-k3.1-pro:standard")!;
   assert.equal(kimi.imageInput, true);
   assert.deepEqual(kimi.cost, { input: 2, cacheRead: 0.2, output: 10 });
-  for (const retired of ["kimi-k3", "glm-5.3", "glm-5.3:fast"]) {
+  for (const retired of ["kimi-k3", "glm-5.3", "glm-5.3:fast", "minimax-m3.1-flash", "minimax-m3.1-flash:fast"]) {
     assert.equal(FALLBACK_MODEL_METADATA.some((m) => m.id === retired), false, retired);
   }
 });
