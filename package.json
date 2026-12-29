@@ -8,12 +8,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/grikomsn/inco-copilot-chat.git"
+    "url": "https://github.com/copilot-chat-userland/inco.git"
   },
   "bugs": {
-    "url": "https://github.com/grikomsn/inco-copilot-chat/issues"
+    "url": "https://github.com/copilot-chat-userland/inco/issues"
   },
-  "homepage": "https://github.com/grikomsn/inco-copilot-chat#readme",
+  "homepage": "https://github.com/copilot-chat-userland/inco#readme",
   "engines": {
     "vscode": "^1.125.0"
   },
