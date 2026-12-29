@@ -34,9 +34,7 @@ This extension is a native VS Code `LanguageModelChatProvider`. It validates you
 3. Open Copilot Chat, select **Manage Models**, add an **Inco** provider entry, name it, and enter the key.
 4. Choose a model available to that workspace.
 
-To use more than one key, add another **Inco** entry with a different name. The entry name is its identity: VS Code namespaces each entry's models per group, stores the key securely, and offers key updates on the entry. Deleting an entry removes its VS Code-owned credential. Commands and local usage use the most recently provisioned entry; chat requests use their selected entry's exact key.
-
-Use **Inco: Manage Connection** to open native provider configuration, **Inco: Test Inference** to verify a real response, and **Inco: Show Local Usage** to inspect device-local activity. The extension does not load `.env` during normal use.
+To use more than one key, add another **Inco** entry with a different name. VS Code offers key updates on the entry, and deleting an entry removes its VS Code-owned credential.
 
 ## Routing and data settings
 
